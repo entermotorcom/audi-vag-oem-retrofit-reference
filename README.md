@@ -72,7 +72,7 @@ Verified OEM-spec Matrix LED and Matrix LED Laser headlight part numbers across 
 | Audi Model | Chassis | Lighting Tier | Left Side OEM Part # | Right Side OEM Part # |
 | :--- | :--- | :--- | :--- | :--- |
 | Audi A5 / S5 / RS5 | B9.5 (F5) | Matrix LED with Laser | `8W6 941 085` | `8W6 941 086` |
-| Audi Q5 / SQ5 | FY Facelift | Matrix LED (non-laser) | `80A 941 035 E` | `80A 941 036 E` |
+| Audi Q5 / SQ5 | FY Facelift | Matrix LED (non-laser) | `80A 941 035` | `80A 941 036` |
 | Audi A7 / S7 / RS6 / RS7 | C8 (4K) | Matrix LED with Laser | `4K8 941 085` | `4K8 941 086` |
 | Audi A8 / S8 | D5 (4N) | Matrix LED with Laser | `4N0 941 113` | `4N0 941 114` |
 | Audi Q7 / SQ7 | 4M Facelift | Matrix LED with Laser | `4M0 941 085` | `4M0 941 086` |
