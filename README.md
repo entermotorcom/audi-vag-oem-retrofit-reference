@@ -124,5 +124,6 @@ Before ordering any VAG retrofit hardware or booking remote coding, prepare:
 * [Audi SFD2 & ODIS Retrofit Compatibility Checker](https://audi-sfd2-checker.entermotorcom.workers.dev/)
 * [Audi 360° Surround View Camera & Calibration Planner](https://audi-360-camera-planner.netlify.app/)
 * [Audi OEM Seat Heating Retrofit Kit Selector](https://audi-oem-seat-heating-retrofit.vercel.app/)
+*  [Audi Side Assist & Blind Spot Radar Lookup](https://audi-side-assist-lookup.onrender.com/)
 
 **Contact / VIN Fitment Support:** `service@entermotor.com` | Website: [EnterMotor](https://www.entermotor.com/)
