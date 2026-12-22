@@ -119,6 +119,10 @@ Before ordering any VAG retrofit hardware or booking remote coding, prepare:
 * [Audi A6 / A7 C8 Side Assist Without ACC Guide](https://www.entermotor.com/blog/audi-a6-a7-c8-side-assist-without-acc/)
 * [VW & Audi Remote ODIS Coding Service](https://www.entermotor.com/product/remote-matching-remote-coding-vw-audi/)
 
----
+## 8.Interactive Retrofit Tools & Handbooks
+* [Audi & VW Remote ODIS & SFD2 Handbook](https://entermotorcom.gitbook.io/audi-vw-odis-sfd2-handbook)
+* [Audi SFD2 & ODIS Retrofit Compatibility Checker](https://audi-sfd2-checker.entermotorcom.workers.dev/)
+* [Audi 360° Surround View Camera & Calibration Planner](https://audi-360-camera-planner.netlify.app/)
+* [Audi OEM Seat Heating Retrofit Kit Selector](https://audi-oem-seat-heating-retrofit.vercel.app/)
 
 **Contact / VIN Fitment Support:** `service@entermotor.com` | Website: [EnterMotor](https://www.entermotor.com/)
